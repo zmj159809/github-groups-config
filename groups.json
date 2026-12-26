@@ -1,13 +1,17 @@
 {
   "format": "github-repository-groups",
   "version": 2,
-  "exportedAt": "2026-12-26T23:03:18.982Z",
+  "exportedAt": "2026-12-26T23:03:25.967Z",
   "owners": {
     "zmj159809": {
       "groups": [
         {
           "id": "1kxd4ce16ybs",
           "name": "开发软件"
+        },
+        {
+          "id": "zwsxt1qxo5da",
+          "name": "fork"
         }
       ],
       "assign": {
