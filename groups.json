@@ -1,7 +1,7 @@
 {
   "format": "github-repository-groups",
   "version": 2,
-  "exportedAt": "2026-12-26T23:03:43.307Z",
+  "exportedAt": "2026-12-26T23:04:09.819Z",
   "owners": {
     "zmj159809": {
       "groups": [
@@ -12,6 +12,10 @@
         {
           "id": "zwsxt1qxo5da",
           "name": "fork"
+        },
+        {
+          "id": "ybrt05prium8",
+          "name": "配置文件\\个人资料"
         }
       ],
       "assign": {
