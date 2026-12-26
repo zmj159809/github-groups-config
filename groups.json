@@ -1,7 +1,7 @@
 {
   "format": "github-repository-groups",
   "version": 2,
-  "exportedAt": "2026-12-26T23:06:23.554Z",
+  "exportedAt": "2026-12-26T23:06:32.975Z",
   "owners": {
     "zmj159809": {
       "groups": [
@@ -23,6 +23,8 @@
         }
       ],
       "assign": {
+        "344710811": "zwsxt1qxo5da",
+        "392630264": "1ilz4cdc59vn",
         "404285171": "zwsxt1qxo5da",
         "438908000": "1ilz4cdc59vn",
         "478848174": "zwsxt1qxo5da",
