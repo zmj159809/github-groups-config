@@ -1,7 +1,7 @@
 {
   "format": "github-repository-groups",
   "version": 2,
-  "exportedAt": "2026-12-26T23:05:36.802Z",
+  "exportedAt": "2026-12-26T23:05:54.834Z",
   "owners": {
     "zmj159809": {
       "groups": [
@@ -25,6 +25,7 @@
       "assign": {
         "438908000": "1ilz4cdc59vn",
         "786185534": "1ilz4cdc59vn",
+        "789199226": "ybrt05prium8",
         "789207452": "ybrt05prium8",
         "899099061": "ybrt05prium8",
         "1004305531": "zwsxt1qxo5da",
