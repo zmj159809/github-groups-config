@@ -1,0 +1,16 @@
+{
+  "format": "github-repository-groups",
+  "version": 2,
+  "exportedAt": "2026-12-26T23:02:59.637Z",
+  "owners": {
+    "zmj159809": {
+      "groups": [
+        {
+          "id": "1kxd4ce16ybs",
+          "name": "开发软件"
+        }
+      ],
+      "assign": {}
+    }
+  }
+}
