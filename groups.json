@@ -1,7 +1,7 @@
 {
   "format": "github-repository-groups",
   "version": 2,
-  "exportedAt": "2026-12-26T23:05:02.966Z",
+  "exportedAt": "2026-12-26T23:05:14.670Z",
   "owners": {
     "zmj159809": {
       "groups": [
@@ -16,9 +16,14 @@
         {
           "id": "ybrt05prium8",
           "name": "配置文件\\个人资料"
+        },
+        {
+          "id": "1ilz4cdc59vn",
+          "name": "折腾测试学习"
         }
       ],
       "assign": {
+        "438908000": "1ilz4cdc59vn",
         "899099061": "ybrt05prium8",
         "1014723845": "ybrt05prium8",
         "1022615928": "1kxd4ce16ybs",
