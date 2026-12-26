@@ -1,7 +1,7 @@
 {
   "format": "github-repository-groups",
   "version": 2,
-  "exportedAt": "2026-12-26T23:02:59.637Z",
+  "exportedAt": "2026-12-26T23:03:14.122Z",
   "owners": {
     "zmj159809": {
       "groups": [
@@ -10,7 +10,9 @@
           "name": "开发软件"
         }
       ],
-      "assign": {}
+      "assign": {
+        "1480436977": "1kxd4ce16ybs"
+      }
     }
   }
 }
